@@ -21,19 +21,19 @@
     <th align="center">최솔</th>
   </tr>
   <tr>
-    <td align="center"><img width="150" alt="천상우" src="img/chun-sangu.jpg" /></td>
-    <td align="center"><img width="150" alt="강세준" src="img/kang-sejun.jpg" /></td>
-    <td align="center"><img width="150" alt="박서영" src="docs/images" /></td>
-    <td align="center"><img width="150" alt="변예원" src="img/byun-yewon.jpg" /></td>
-    <td align="center"><img width="150" alt="이채영" src="docs/images/team/member5.png" /></td>
-    <td align="center"><img width="150" alt="최솔" src="img/choi-sol.jpg" /></td>
+    <td align="center"><img width="150" height="193" alt="천상우" src="img/chun-sangu.jpg" /></td>
+    <td align="center"><img width="150" height="193" alt="강세준" src="img/kang-sejun.jpg" /></td>
+    <td align="center"><img width="150" height="193" alt="박서영" src="docs/images" /></td>
+    <td align="center"><img width="150" height="193" alt="변예원" src="img/byun-yewon.jpg" /></td>
+    <td align="center"><img width="150" height="193" alt="이채영" src="docs/images/team/member5.png" /></td>
+    <td align="center"><img width="150" height="193" alt="최솔" src="img/choi-sol.jpg" /></td>
   </tr>
   <tr>
     <td align="center">
       <b>PM</b><br/>
       <a href="https://github.com/tkddn89621">@tkddn89621</a>
     </td>
-    <td align="center">t
+    <td align="center">
       <b>Frontend</b><br/>
       <a href="https://github.com/gangsejun0854-gsj">@gangsejun0854-gsj</a>
     </td>
